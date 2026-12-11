@@ -1,0 +1,24 @@
+Status,Task,Story,Priority
+Done,Rebalance economy and add repeat-catch bonus,US06,High
+Done,Add tow reel to Rows B and C,US03,High
+Done,Fix row C chase paths,US03,High
+Done,Replace block cars with Blender models,US04,Medium
+Done,Fix camera going inside parked cars,US09,High
+Done,Fix wrong message after releasing REEL,US03,High
+Done,Fix tiles covering the billboard,US09,Medium
+Done,Fix floating and gapped trees and props,US09,Medium
+Done,Move buildings off the roads,US09,Medium
+Done,Add new map props,US09,Low
+Done,Turn off debug printing,US07,Medium
+Done,Write automated tests,US07,High
+Done,Run end-to-end and invalid-input tests,US02,High
+Done,Write README and testing summary,US01,High
+In Progress,Submit report and ZIP,US01,High
+In Progress,Rehearse presentation and demo,US01,High
+To Do,Test on a real phone,US09,High
+To Do,Playtest with people who have not seen the game,US01,High
+To Do,Upload the project to GitHub,US07,High
+Backlog,Six-player server test,US11,Medium
+Backlog,Badges icon and thumbnails,US14,Low
+Backlog,Public release,US14,Low
+Backlog,Trading or stealing design,US14,Low
