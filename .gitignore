@@ -1,0 +1,9 @@
+# Roblox Studio lock and autosave files
+*.rbxl.lock
+*.rbxlx.lock
+*_AutoRecovery*
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
